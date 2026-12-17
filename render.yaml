@@ -1,7 +1,3 @@
-databases:
-  - name: slack-agent-db
-    plan: basic-256mb
-
 services:
   - type: web
     name: slack-ai-agent
